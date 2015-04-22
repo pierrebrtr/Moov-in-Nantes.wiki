@@ -1,1 +1,1 @@
-Welcome to the Tan wiki!
+Welcome to the Moov'in Nantes wiki!
